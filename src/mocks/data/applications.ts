@@ -1,0 +1,56 @@
+import type { Application } from "@/types/application";
+
+export const mockApplications: Application[] = [
+  {
+    id: "app-ichi-ai",
+    code: "ICHI_AI",
+    name: "ICHI AI",
+    description: "Trợ lý AI học tập của ICHI SKILL.",
+    integrationType: "ICHI_NATIVE",
+    launchUrl: "/apps/ichi-ai",
+    status: "ACTIVE",
+  },
+  {
+    id: "app-canva",
+    code: "CANVA",
+    name: "Canva Education",
+    description: "Công cụ thiết kế sáng tạo với đăng nhập một lần.",
+    integrationType: "SAML",
+    launchUrl: null,
+    clientId: "canva-demo-sp",
+    config: {
+      launchMode: "IDP_INITIATED",
+      idpInitiatedSsoUrlName: "canva",
+      requireEmail: true,
+      allowedEmailDomains: ["demo.ichi.edu.vn"],
+    },
+    status: "ACTIVE",
+  },
+  {
+    id: "app-scratch",
+    code: "SCRATCH",
+    name: "Scratch",
+    description: "Lập trình kéo thả cho học sinh.",
+    integrationType: "EXTERNAL_LINK",
+    launchUrl: "https://scratch.mit.edu",
+    status: "ACTIVE",
+  },
+  {
+    id: "app-wordwall",
+    code: "WORDWALL",
+    name: "Wordwall",
+    description: "Trò chơi học tập tương tác.",
+    integrationType: "EXTERNAL_LINK",
+    launchUrl: "https://wordwall.net",
+    status: "ACTIVE",
+  },
+  {
+    id: "app-khan",
+    code: "KHAN_ACADEMY",
+    name: "Khan Academy",
+    description: "Khóa học miễn phí đa lĩnh vực.",
+    integrationType: "GOOGLE",
+    launchUrl: "https://www.khanacademy.org",
+    status: "ACTIVE",
+  },
+];
